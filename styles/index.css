@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: inter;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* border: 2px solid red; */
+    padding: 15px 0;
+    width: 82%;
+    margin: 0 auto;
+}
+#nav-bar ul{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 13px;
+    /* font-style: medium; */
+}
+#nav-bar ul button{
+    padding: 12px;
+    color: #FFFFFF;
+    background-color: #4CAF4F;
+    border: none;
+    border-radius: 6px;
+}
+#hero-page{
+    display: flex;
+    justify-content:space-between;
+     width: 82%;
+    margin: 0 auto;
+}
+.hero-section{
+    background-color: #F5F7FA;
+    padding-top: 60px;
+}
+.hero-txt{
+    padding-top: 70px;
+}
+.hero-txt h1:nth-child(1){
+    color: #4D4D4D;
+    font-size: 50px;
+}
+.hero-txt h1:nth-child(2){
+    color:#4CAF4F;
+     font-size: 50px;
+}
+.hero-txt p{
+    font-size: 12px;
+    color: #717171;
+    padding-top: 10px;
+}
+.hero-txt button{
+    background-color: #4CAF4F;
+    color: #FFFFFF;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+.circle{
+    padding-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-bottom: 10px;
+}
+#client{
+    padding-top: 30px;
+}
+.client-txt{
+   text-align: center;
+   color: #4D4D4D;
+}
+.client-txt h2{
+       font-size: 28px;
+}
+.client-txt p{
+    padding-top: 10px;
+    font-size: 12px;
+}
+.client-logo{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 40px;
+}
+.Manage-txt{
+    text-align: center;
+    padding-top: 60px;
+    color: #4D4D4D;
+}
+.Manage-txt h2{
+    font-size: 28px;
+}
+.Manage-txt p{
+    font-size: 12px;
+    padding-top: 10px;
+}
+#membership{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 35px;
+}
+#membership p{
+    color:#717171;
+     font-size: 12px;
+     padding-top: 3px;
+}
+#membership h4{
+    color: #4D4D4D;
+    padding-top: 4px;
+}
+.organisation{
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+   background-color: #FFFFFF;
+   padding: 25px 20px;
+}
+.national{
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+   background-color: #FFFFFF;
+   padding: 25px 20px;
+}
+.groups{
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+   background-color: #FFFFFF;
+   padding: 25px 20px;
+}
+#unseen{
+    display: flex;
+    justify-content: space-between;
+    width: 75%;
+    margin: 0 auto;
+    padding-top: 70px;
+}
+
+.pixel-txt p{
+    color: #717171;
+    font-size: 12px;
+}
+.pixel-txt h3{
+    color: #4D4D4D;
+}
+.pixel-txt button{
+    background-color: #4CAF4F;
+    color: #FFFFFF;
+    border: none;
+    padding: px;
+    border-radius: 5px;
+}
